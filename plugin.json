@@ -1,0 +1,16 @@
+{
+  "name": "llm-wiki-plugin",
+  "version": "1.0.0",
+  "description": "Compounding personal knowledge base builder and maintainer based on the LLM Wiki pattern",
+  "author": {
+    "name": "Antigravity Agent"
+  },
+  "license": "MIT",
+  "keywords": [
+    "wiki",
+    "knowledge-base",
+    "notes",
+    "compounding",
+    "lint"
+  ]
+}
